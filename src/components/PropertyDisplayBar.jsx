@@ -35,7 +35,7 @@ const PropertyDisplayBar = ({ viewMode, setViewMode, totalRecords = 0 }) => {
     setSearchParams(newParams, { replace: true });
   };
   return (
-    <div className="w-full bg-white dark:bg-slate-900/40 backdrop-blur-xl border border-slate-200 dark:border-slate-800 p-4 shadow-md mb-6 flex items-center justify-between gap-4 transition-colors duration-300 animate-fade-in">
+    <div className="w-full bg-white dark:bg-slate-800 backdrop-blur-xl border border-slate-200 dark:border-slate-800 p-4 shadow-md mb-12 flex items-center justify-between gap-4 transition-colors duration-300 animate-fade-in">
       {/* Left Block: Real-time Data Record Counters info string */}
       <div className="text-xs font-light text-slate-400 uppercase tracking-wider">
         Toplam{" "}

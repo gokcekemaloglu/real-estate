@@ -60,7 +60,7 @@ const PropertyFilters = () => {
 
   return (
     <div
-      className="w-full bg-white dark:bg-slate-800 backdrop-blur-xl border border-slate-200 dark:border-slate-800 p-6 shadow-xl mb-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-end transition-colors duration-300"
+      className="w-full bg-white dark:bg-slate-800 backdrop-blur-xl border border-slate-200 dark:border-slate-800 p-6 shadow-xl mb-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-end transition-colors duration-300"
     >
       {/* 1. Keyword Text Search */}
       <div className="flex flex-col gap-1.5">
