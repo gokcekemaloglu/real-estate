@@ -6,7 +6,7 @@ const HeroSection = () => {
   return (
     <div className="relative min-h-115 sm:min-h-0 sm:h-110 md:h-120 flex items-center justify-center bg-slate-50 dark:bg-brand-dark overflow-hidden font-display transition-colors duration-300 pt-28 sm:pt-24 md:pt-16">
       {/* Background Geometric Line Effect - Fully uniform across layout boundaries */}
-      <div className="absolute inset-0 opacity-[0.03] dark:opacity-5 bg-[linear-gradient(to_right,#b45309_1px,transparent_1px),linear-gradient(to_bottom,#b45309_1px,transparent_1px)] bg-size-[4rem_4rem]"></div>      
+      <div className="absolute inset-0 opacity-[0.12] dark:opacity-15 bg-[linear-gradient(to_right,#b45309_1px,transparent_1px),linear-gradient(to_bottom,#b45309_1px,transparent_1px)] bg-size-[4rem_4rem]"></div>      
       {/* Content Container */}
       <div className="relative z-10 max-w-6xl mx-auto px-6 text-center flex flex-col items-center">
         <span className="text-[10px] md:text-[12px] uppercase tracking-[0.25em] text-brand-gold font-bold mb-3 block animate-fade-in">
@@ -32,7 +32,7 @@ const HeroSection = () => {
             type="button"
             title='Bize Ulaşın'
             onClick={() => navigate("/contact")} 
-            className="px-8 py-3 text-xs uppercase tracking-widest text-slate-700 dark:text-slate-300 border border-slate-300 dark:border-slate-800 hover:border-brand-gold dark:hover:border-brand-gold transition-all duration-300 cursor-pointer bg-white/20 dark:bg-transparent"
+            className="px-8 py-3 text-xs uppercase tracking-widest text-brand-dark hover:text-brand-gold dark:text-slate-300 border border-brand-dark dark:border-slate-800 hover:border-brand-gold dark:hover:border-brand-gold transition-all duration-300 cursor-pointer bg-slate-50 hover:bg-white dark:bg-transparent"
           >
             Bize Ulaşın
           </button>

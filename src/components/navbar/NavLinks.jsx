@@ -12,7 +12,7 @@ const NavLinks = ({ isAdmin, token }) => {
           to={route.path}
           className={({ isActive }) =>
             `after-line py-1 transition-colors duration-300 cursor-pointer whitespace-nowrap ${
-              isActive ? "text-brand-gold font-semibold" : "hover:text-brand-gold/50 after:w-0"
+              isActive ? "text-brand-gold dark:text-amber-400 font-semibold" : "hover:text-brand-gold dark:hover:text-amber-400 after:w-0"
             }`
           }
         >

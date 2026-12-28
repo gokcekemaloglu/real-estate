@@ -73,6 +73,10 @@ body {
     transition: width 0.3s ease, left 0.3s ease;
   }
 
+  &:is(.dark *)::after {
+    background-color: var(--color-amber-400);
+  }
+
   &:hover::after {
     width: 100%;
     left: 0;
