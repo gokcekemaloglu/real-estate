@@ -21,7 +21,7 @@ const PropertyRowCard = ({ property, propertyImages, isFavorite = false, onFavor
   const resolvedImageSrc = resolveMediaUrl(targetCoverImage?.imageUrl);
 
   return (
-    <div className="group bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-lg overflow-hidden flex flex-col md:flex-row items-stretch gap-4 transition-all duration-300 hover:shadow-xl animate-fade-in w-full">
+    <div className="group bg-white hover:bg-slate-100 dark:bg-slate-900 dark:hover:bg-slate-800/75 border border-slate-200 dark:border-slate-800 shadow-xl overflow-hidden flex flex-col md:flex-row items-stretch gap-4 transition-all duration-300 hover:shadow-xl animate-fade-in w-full hover:md:scale-101">
       {/* Left Segment: Premium Image Framework Panel */}
       <div className="relative h-48 w-full md:w-64 bg-slate-200 dark:bg-slate-950 overflow-hidden shrink-0 cursor-pointer" onClick={() => navigate(`/properties/${property?._id}`)}>
         {resolvedImageSrc ? (
@@ -78,7 +78,7 @@ const PropertyRowCard = ({ property, propertyImages, isFavorite = false, onFavor
           <button
             title="Detayları Gör"
             onClick={() => navigate(`/properties/${property?._id}`)}
-            className="text-[11px] uppercase tracking-wider text-slate-700 dark:text-slate-300 font-medium border-b border-slate-300 dark:border-slate-700 hover:border-brand-gold dark:hover:border-brand-gold pb-0.5 transition-colors duration-300 cursor-pointer whitespace-nowrap"
+            className="text-[11px] uppercase tracking-wider text-slate-700 dark:text-slate-300 hover:text-brand-gold font-medium border-b border-slate-300 dark:border-slate-600 hover:border-brand-gold dark:hover:border-brand-gold pb-0.5 transition-colors duration-300 cursor-pointer whitespace-nowrap hover:scale-105"
           >
             Detayları Gör
           </button>

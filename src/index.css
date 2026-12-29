@@ -1,6 +1,6 @@
 @import "tailwindcss";
 /* Official Tailwind v4 directive to enable class-based dark mode (Placed outside @theme) */
-@variant dark (&:where(.dark, .dark *));
+@custom-variant dark (&:where(.dark, .dark *));
 
 body {
   font-family: "Urbanist", sans-serif;
