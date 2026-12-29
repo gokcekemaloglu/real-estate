@@ -34,7 +34,7 @@ const HomeFeatured = () => {
 
   if (!loading && featuredProperties?.length === 0) return null;
   return (
-    <section className="py-16 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800/60 transition-colors duration-300 relative overflow-hidden">
+    <section className="pt-24 pb-16 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800/60 transition-colors duration-300 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
         {/* Elegant Section Title Ribbon */}
         <div className="text-center mb-10 md:mb-14">
@@ -42,7 +42,7 @@ const HomeFeatured = () => {
             Günün Popüler İlanları
           </span>
           <h2 className="text-2xl md:text-3xl font-light tracking-tight text-slate-900 dark:text-white font-serif">
-            Haftanın Öne Çıkan <span className="italic text-brand-gold dark:text-amber-400 font-normal">Fırsat İlanları</span>
+            Haftanın Öne Çıkan <span className="text-brand-gold dark:text-amber-400 font-normal">Fırsat İlanları</span>
           </h2>
           <div className="w-12 h-px bg-brand-gold/40 mx-auto mt-3"></div>
         </div>

@@ -31,16 +31,16 @@ const HomeCategories = () => {
     navigate(`/properties?${query}&page=1`);
   };
   return (
-    <section className="py-16 bg-slate-50 dark:bg-slate-950/20 border-y border-slate-100 dark:border-slate-900/60 transition-colors duration-300 relative overflow-hidden">
+    <section className="pt-24 pb-16 bg-slate-50 dark:bg-slate-950/20 border-y border-slate-100 dark:border-slate-900/60 transition-colors duration-300 relative overflow-hidden">
       <div className="absolute inset-0 opacity-[0.03] dark:opacity-5 bg-[linear-gradient(to_right,#b45309_1px,transparent_1px),linear-gradient(to_bottom,#b45309_1px,transparent_1px)] bg-size-[4rem_4rem]"></div>
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">        
         {/* Section Title Ribbon */}
         <div className="text-center mb-12 md:mb-16">
-          <span className="text-[12px] uppercase tracking-[0.3em] text-brand-gold font-bold mb-2 block">
+          <span className="text-[14px] uppercase tracking-[0.3em] text-brand-gold font-bold mb-2 block">
             Hızlı Kategoriler
           </span>
           <h2 className="text-3xl md:text-4xl font-light tracking-tight text-slate-900 dark:text-white font-serif">
-            Aradığınız Portföyü <span className="italic text-brand-gold dark:text-amber-400">Hemen Bulun</span>
+            Aradığınız Portföyü <span className="text-brand-gold dark:text-amber-400">Hemen Bulun</span>
           </h2>
           <div className="w-12 h-px bg-brand-gold/40 mx-auto mt-4"></div>
         </div>

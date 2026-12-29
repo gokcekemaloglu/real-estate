@@ -34,7 +34,7 @@ const HomeServices = () => {
     }
   ];
   return (
-    <section className="py-20 bg-white dark:bg-brand-dark transition-colors duration-300 relative overflow-hidden">
+    <section className="pt-28 pb-20 bg-white dark:bg-brand-dark transition-colors duration-300 relative overflow-hidden">
       {/* Subtle luxury brand identifier watermark background container */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[14vw] font-serif italic font-extrabold text-slate-400/10 dark:text-white/5 pointer-events-none select-none tracking-widest uppercase text-center">
         Görkem <br /> Emlak
@@ -44,11 +44,11 @@ const HomeServices = () => {
         
         {/* Section Header */}
         <div className="text-center mb-16 md:mb-20">
-          <span className="text-[12px] uppercase tracking-[0.3em] text-brand-gold font-bold mb-2 block">
+          <span className="text-[14px] uppercase tracking-[0.3em] text-brand-gold font-bold mb-2 block">
             Çalışma İlkelerimiz
           </span>
           <h2 className="text-3xl md:text-4xl font-light tracking-tight text-slate-900 dark:text-white font-serif">
-            Gayrimenkulde Güvenilir <span className="italic text-brand-gold dark:text-amber-400">Hizmet Standartları</span>
+            Gayrimenkulde Güvenilir <span className="text-brand-gold dark:text-amber-400">Hizmet Standartları</span>
           </h2>
           <div className="w-12 h-px bg-brand-gold/40 mx-auto mt-4"></div>
         </div>
