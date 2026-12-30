@@ -23,11 +23,11 @@ const FavoriteButton = ({ propertyId, size = "md", className = "" }) => {
     <button
       type="button"
       onClick={handleClick}
-      className={`z-20 ${buttonSize} rounded-full bg-white dark:bg-slate-900/60 backdrop-blur-md flex items-center justify-center border shadow-lg text-white hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer group/heart ${className}`}
+      className={`z-20 ${buttonSize} rounded-full bg-white dark:bg-neutral-400  backdrop-blur-md flex items-center justify-center shadow-lg text-white hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer group/heart ${className}`}
       title={isFavorite ? "Favorilerimden Kaldır" : "Favorilerime Ekle"}
     >
       <svg
-        className={`${iconSize} transition-colors duration-300 ${isFavorite ? "fill-brand-gold text-brand-gold animate-heart-beat" : "fill-transparent text-neutral-400 group-hover/heart:text-brand-gold"}`}
+        className={`${iconSize} transition-colors duration-300 ${isFavorite ? "fill-brand-gold text-brand-gold animate-heart-beat" : "fill-transparent text-neutral-400 dark:text-neutral-600 group-hover/heart:text-brand-gold"}`}
         fill="none"
         stroke="currentColor"
         strokeWidth="2"

@@ -28,7 +28,7 @@ const PropertyFeaturesPanel = ({ property }) => {
   };
 
   return (
-    <div className="lg:col-span-5 bg-white dark:bg-neutral-900/40 backdrop-blur-xl border border-neutral-200 dark:border-neutral-800 p-8 shadow-xl flex flex-col gap-6">
+    <div className="lg:col-span-5 bg-white dark:bg-neutral-950 backdrop-blur-xl border border-neutral-200 dark:border-none p-8 shadow-xl flex flex-col gap-6">
       <div>
         <span className="text-[10px] uppercase tracking-wider text-brand-gold font-semibold block mb-1">
           {property?.neighbourhood} / {property?.district} / {property?.city}
@@ -121,14 +121,14 @@ const PropertyFeaturesPanel = ({ property }) => {
         </div>
       </div>
       {/* Premium Hardware Flags Indicators Row Grid */}
-      <div className="grid grid-cols-3 gap-2 pt-4 border-t border-neutral-200 dark:border-neutral-800/60 text-[9px] uppercase font-medium text-neutral-400 text-center">
-        <div className={`py-1.5 border ${property?.isFurnished ? "border-brand-gold/30 text-brand-gold bg-brand-gold/5" : "border-neutral-300 dark:border-neutral-800/60"}`}>
+      <div className="grid grid-cols-3 gap-2 pt-4 border-t border-neutral-200 dark:border-neutral-800/60 text-[11px] uppercase font-medium text-neutral-400 text-center">
+        <div className={`py-1.5 border ${property?.isFurnished ? "border-brand-gold text-brand-gold bg-brand-gold/5" : "border-neutral-300 dark:border-neutral-400/50"}`}>
           {property?.isFurnished ? "Eşyalı" : "Eşyasız"}
         </div>
-        <div className={`py-1.5 border ${property?.hasElevator ? "border-brand-gold/30 text-brand-gold bg-brand-gold/5" : "border-neutral-300 dark:border-neutral-800/60"}`}>
+        <div className={`py-1.5 border ${property?.hasElevator ? "border-brand-gold text-brand-gold bg-brand-gold/5" : "border-neutral-300 dark:border-neutral-400/50"}`}>
           Asansör {property?.hasElevator ? "Var" : "Yok"}
         </div>
-        <div className={`py-1.5 border ${property?.hasParking ? "border-brand-gold/30 text-brand-gold bg-brand-gold/5" : "border-neutral-300 dark:border-neutral-800/60"}`}>
+        <div className={`py-1.5 border ${property?.hasParking ? "border-brand-gold text-brand-gold bg-brand-gold/5" : "border-neutral-300 dark:border-neutral-400/50"}`}>
           Otopark {property?.hasParking ? "Var" : "Yok"}
         </div>
       </div>
