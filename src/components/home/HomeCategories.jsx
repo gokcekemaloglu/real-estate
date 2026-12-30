@@ -2,9 +2,9 @@ import React from "react";
 import { useNavigate } from "react-router-dom";
 // import ImagePlaceholder from '../ImagePlaceholder';
 // Static category images (bundled and cache-busted by Vite)
-import saleImage from "../../assets/categories/Sale.jpeg";
-import rentImage from "../../assets/categories/Rent.jpeg";
-import transferImage from "../../assets/categories/Transfer.jpeg";
+import saleImage from "../../assets/categories/sale.webp";
+import rentImage from "../../assets/categories/rent.webp";
+import transferImage from "../../assets/categories/transfer.webp";
 
 const HomeCategories = () => {
   const navigate = useNavigate();
