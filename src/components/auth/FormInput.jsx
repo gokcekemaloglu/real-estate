@@ -38,7 +38,7 @@ const FormInput = ({
             type="button"
             title="Şifre"
             onClick={() => setShowPassword(prev => !prev)}
-            className="absolute right-3 top-1/2 -tranneutral-y-1/2 text-neutral-400 hover:text-brand-gold transition-colors duration-200 cursor-pointer p-1"
+            className="absolute right-3 top-1/2 -translate-y-1/2 text-neutral-400 hover:text-brand-gold transition-colors duration-200 cursor-pointer p-1"
             aria-label={showPassword ? "Hide password" : "Show password"}
           >
             {showPassword ? (
