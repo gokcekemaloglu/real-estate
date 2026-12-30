@@ -67,7 +67,7 @@ const HomeCategories = () => {
               />
 
               {/* Dark Overlaid Vignette Gradient */}
-              <div className="absolute inset-0 bg-linear-to-t from-brand-dark via-brand-dark/30 to-transparent opacity-90 group-hover:opacity-80 transition-opacity duration-300"></div>
+              <div className="absolute inset-0 bg-linear-to-t from-brand-dark via-brand-dark/10 to-transparent opacity-80 group-hover:opacity-60 transition-opacity duration-300"></div>
 
               {/* Central Absolute Title Card Metadata segment */}
               <div className="absolute bottom-4 left-6 right-6 flex flex-col gap-1 z-20">
