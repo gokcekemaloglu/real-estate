@@ -10,7 +10,7 @@ const PropertyMediaGallery = ({
   badges,
   topRightContent,
   heroHeightClass = "h-80",
-  containerBgClass = "bg-slate-100 dark:bg-slate-950",
+  containerBgClass = "bg-neutral-100 dark:bg-neutral-950",
   thumbLabel = "Fotoğraflar",
 }) => {
   const {
@@ -25,11 +25,11 @@ const PropertyMediaGallery = ({
     <ImagePlaceholder type="property" showText={true} />
   );
   return (
-    <div className="flex flex-col gap-3 animate-fade-in w-full text-xs font-light text-slate-700 dark:text-slate-300 select-none">
+    <div className="flex flex-col gap-3 animate-fade-in w-full text-xs font-light text-neutral-700 dark:text-neutral-300 select-none">
       {activeImage && (
         <div
           onClick={() => triggerLightboxView(activeImage)}
-          className={`relative ${heroHeightClass} w-full ${containerBgClass} overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-800 ${
+          className={`relative ${heroHeightClass} w-full ${containerBgClass} overflow-hidden shadow-2xl border border-neutral-200 dark:border-neutral-800 ${
             activeImage === FALLBACK_KEY ? "cursor-default" : "cursor-zoom-in group"
           }`}
         >
@@ -59,7 +59,7 @@ const PropertyMediaGallery = ({
  
       {images?.length > 1 && (
         <div className="flex flex-col gap-2 pt-1">
-          <span className="text-[9px] uppercase tracking-wider text-slate-400 font-medium">
+          <span className="text-[9px] uppercase tracking-wider text-neutral-400 font-medium">
             {thumbLabel} ({images?.length})
           </span>
           <div className="flex items-center gap-3 overflow-x-auto pb-2 custom-scrollbar">
@@ -71,10 +71,10 @@ const PropertyMediaGallery = ({
                 <div
                   key={image?._id}
                   onClick={() => triggerLightboxView(fullUrl)}
-                  className={`w-16 h-16 bg-slate-50 dark:bg-slate-950 border overflow-hidden cursor-pointer transition-all duration-300 shrink-0 ${
+                  className={`w-16 h-16 bg-neutral-50 dark:bg-neutral-950 border overflow-hidden cursor-pointer transition-all duration-300 shrink-0 ${
                     isSelected
                       ? "border-brand-gold shadow-md ring-1 ring-brand-gold scale-95"
-                      : "border-slate-200 dark:border-slate-800 opacity-60 hover:opacity-100"
+                      : "border-neutral-200 dark:border-neutral-800 opacity-60 hover:opacity-100"
                   }`}
                 >
                   <img

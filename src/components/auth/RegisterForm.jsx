@@ -66,7 +66,7 @@ const RegisterForm = (props) => {
         className={`w-full py-3.5 mt-2 font-semibold text-center tracking-widest transition-all duration-300 rounded-sm shadow-md ${
           isKvkkAccepted
             ? "btn-premium cursor-pointer opacity-100 dark:shadow-lg dark:hover:shadow-brand-gold/10"
-            : "bg-slate-200 dark:bg-slate-800 text-slate-400 dark:text-slate-600 cursor-not-allowed opacity-50 shadow-none pointer-events-none"
+            : "bg-neutral-200 dark:bg-neutral-800 text-neutral-400 dark:text-neutral-600 cursor-not-allowed opacity-50 shadow-none pointer-events-none"
         }`}
       >
         {isSubmitting ? "Yükleniyor" + "..." : "Kayıt Ol"}

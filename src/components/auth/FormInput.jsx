@@ -18,7 +18,7 @@ const FormInput = ({
   const computedType = isPasswordType ? (showPassword ? "text" : "password") : type
   return (
     <div className="flex flex-col gap-1.5">
-      <label className="text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400 font-medium">
+      <label className="text-xs uppercase tracking-wider text-neutral-500 dark:text-neutral-400 font-medium">
         {label}
       </label>
       <div className="relative w-full">
@@ -38,7 +38,7 @@ const FormInput = ({
             type="button"
             title="Şifre"
             onClick={() => setShowPassword(prev => !prev)}
-            className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-brand-gold transition-colors duration-200 cursor-pointer p-1"
+            className="absolute right-3 top-1/2 -tranneutral-y-1/2 text-neutral-400 hover:text-brand-gold transition-colors duration-200 cursor-pointer p-1"
             aria-label={showPassword ? "Hide password" : "Show password"}
           >
             {showPassword ? (

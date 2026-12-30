@@ -29,11 +29,11 @@ const ProfileAvatar = ({ currentUserInfo, user }) => {
     
   };
   return (
-    <div className="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 shadow-md flex flex-col sm:flex-row items-center gap-6 mb-8 transition-colors duration-300 animate-fade-in">
+    <div className="w-full bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 p-6 shadow-md flex flex-col sm:flex-row items-center gap-6 mb-8 transition-colors duration-300 animate-fade-in">
       {/* Interactive Avatar Container Sphere */}
       <div
         onClick={() => fileInputRef.current?.click()}
-        className="relative w-24 h-24 rounded-full overflow-hidden border-2 border-brand-gold bg-slate-100 dark:bg-slate-950 group cursor-pointer shadow-lg shrink-0"
+        className="relative w-24 h-24 rounded-full overflow-hidden border-2 border-brand-gold bg-neutral-100 dark:bg-neutral-950 group cursor-pointer shadow-lg shrink-0"
       >
         <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
           <span className="text-[10px] text-white uppercase tracking-wider font-medium font-sans">
@@ -53,10 +53,10 @@ const ProfileAvatar = ({ currentUserInfo, user }) => {
         <span className="text-[10px] uppercase tracking-widest text-brand-gold font-semibold">
           Görkem Emlak Üyesi
         </span>
-        <h2 className="text-lg font-serif font-normal text-slate-800 dark:text-white tracking-wide">
+        <h2 className="text-lg font-serif font-normal text-neutral-800 dark:text-white tracking-wide">
           {user?.firstName || "—"} {user?.lastName || "—"}
         </h2>
-        <p className="text-xs text-slate-400 dark:text-slate-500 font-light tracking-wide">
+        <p className="text-xs text-neutral-400 dark:text-neutral-500 font-light tracking-wide">
           {user?.email || "—"}
         </p>
       </div>

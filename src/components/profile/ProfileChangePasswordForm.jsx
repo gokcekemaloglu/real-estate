@@ -20,8 +20,8 @@ const ProfileChangePasswordForm = ({ currentUserId }) => {
     },
   });
   return (
-    <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-md transition-colors duration-300 w-full flex flex-col gap-5">
-      <h3 className="text-xs uppercase tracking-widest text-slate-400 font-medium mb-2 border-b border-slate-100 dark:border-slate-800/60 pb-3">
+    <div className="bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 p-6 sm:p-8 shadow-md transition-colors duration-300 w-full flex flex-col gap-5">
+      <h3 className="text-xs uppercase tracking-widest text-neutral-400 font-medium mb-2 border-b border-neutral-100 dark:border-neutral-800/60 pb-3">
         Güvenlik & Şifre Değiştirme
       </h3>
 

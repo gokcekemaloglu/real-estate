@@ -13,16 +13,16 @@ const ContactMap = () => {
   return (
     <div className="lg:col-span-7 flex flex-col gap-4">
       <div className="flex flex-col gap-2">
-        <h3 className="text-xl font-serif text-slate-800 dark:text-white tracking-wide">
+        <h3 className="text-xl font-serif text-neutral-800 dark:text-white tracking-wide">
           Konumumuz
         </h3>
-        <p className="text-sm text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+        <p className="text-sm text-neutral-500 dark:text-neutral-400 font-light leading-relaxed">
           Ofisimizi ziyaret etmek isterseniz, aşağıdaki haritadan yol tarifi alabilirsiniz.
         </p>
       </div>
  
       {/* Map */}
-      <div className="relative w-full h-80 lg:h-105 border border-slate-200 dark:border-slate-800 shadow-md overflow-hidden">
+      <div className="relative w-full h-80 lg:h-105 border border-neutral-200 dark:border-neutral-800 shadow-md overflow-hidden">
         <iframe
           title="Görkem Emlak Ofis Konumu"
           src={mapEmbedUrl}
@@ -42,7 +42,7 @@ const ContactMap = () => {
         title='Yol Tarifi Al'
         target="_blank"
         rel="noopener noreferrer"
-        className="group inline-flex items-center gap-2 self-start text-sm uppercase tracking-[0.2em] text-slate-700 dark:text-slate-300 border-b border-brand-gold/50 hover:border-brand-gold pb-1 transition-colors"
+        className="group inline-flex items-center gap-2 self-start text-sm uppercase tracking-[0.2em] text-neutral-700 hover:text-brand-gold dark:text-neutral-300 border-b border-brand-gold/50 hover:border-brand-gold pb-1 transition-colors hover:scale-105"
       >
         <svg
           width="16"
@@ -57,7 +57,7 @@ const ContactMap = () => {
           <polygon points="3 11 22 2 13 21 11 13 3 11" />
         </svg>
         Yol Tarifi Al
-        <span className="group-hover:translate-x-1 transition-transform">
+        <span className="group-hover:tranneutral-x-1 transition-transform duration-300">
           →
         </span>
       </a>

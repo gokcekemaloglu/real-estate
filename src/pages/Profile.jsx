@@ -42,23 +42,23 @@ const Profile = () => {
 
   if (loading && !user?.userName) {
     return (
-      <div className="flex items-center justify-center min-h-screen bg-slate-50 dark:bg-brand-dark">
-        <div className="w-10 h-10 border-2 border-slate-200 border-t-brand-gold rounded-full animate-spin"></div>
+      <div className="flex items-center justify-center min-h-screen bg-neutral-50 dark:bg-brand-dark">
+        <div className="w-10 h-10 border-2 border-neutral-200 border-t-brand-gold rounded-full animate-spin"></div>
       </div>
     )
   }
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-brand-dark pt-32 pb-24 font-display transition-colors duration-300 relative overflow-hidden text-xs font-light text-slate-700 dark:text-slate-300">
+    <div className="min-h-screen bg-neutral-50 dark:bg-brand-dark pt-32 pb-24 font-display transition-colors duration-300 relative overflow-hidden text-xs font-light text-neutral-700 dark:text-neutral-300">
       {/* Background Luxury Line Grid */}
       <div className="absolute inset-0 opacity-[0.02] dark:opacity-5 bg-[linear-gradient(to_right,#b45309_1px,transparent_1px),linear-gradient(to_bottom,#b45309_1px,transparent_1px)] bg-size-[4rem_4rem]"></div>
 
       <div className="max-w-4xl mx-auto px-6 relative z-10 flex flex-col gap-6">
         {/* Header Toolbar Title Section */}
-        <div className="flex flex-col gap-1 border-b border-slate-100 dark:border-slate-800 pb-4">
+        <div className="flex flex-col gap-1 border-b border-neutral-100 dark:border-neutral-800 pb-4">
           <span className="text-[10px] uppercase tracking-[0.3em] text-brand-gold font-medium block">
             Kişisel Yönetim Portalı
           </span>
-          <h1 className="text-xl font-serif text-slate-800 dark:text-white font-light tracking-wide">
+          <h1 className="text-xl font-serif text-neutral-800 dark:text-white font-light tracking-wide">
             Hesap Bilgilerim / <span className="italic text-brand-gold dark:text-amber-400">Profil Ayarları</span>
           </h1>
         </div>
@@ -69,7 +69,7 @@ const Profile = () => {
           {/* Block B: Identity Personal Information Fields Grid */}
           <ProfileUpdateForm formik={formik} />
           {/* Core Submit Operations Action Row */}
-          <div className="flex justify-end pt-2 border-t border-slate-100 dark:border-slate-800">
+          <div className="flex justify-end pt-2 border-t border-neutral-100 dark:border-neutral-800">
             <button 
               type="submit"
               title={formik?.isSubmitting ? "Güncelleniyor..." : "Değişiklikleri Kaydet"}

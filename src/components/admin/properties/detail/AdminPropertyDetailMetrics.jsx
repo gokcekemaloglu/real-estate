@@ -113,25 +113,25 @@ const AdminPropertyDetailMetrics = ({property}) => {
           <div
             className={`w-1.5 h-1.5 ${property?.isFurnished ? "bg-brand-gold" : "bg-slate-300 dark:bg-slate-700"}`}
           ></div>
-          <span>{property?.isFurnished ? "Eşyalı" : "Eşyasız"}</span>
+          <span className={`${property?.isFurnished ? "text-brand-gold" : "text-slate-300 dark:text-slate-700"}`}>{property?.isFurnished ? "Eşyalı" : "Eşyasız"}</span>
         </div>
         <div className="flex items-center gap-2">
           <div
             className={`w-1.5 h-1.5 ${property?.hasElevator ? "bg-brand-gold" : "bg-slate-300 dark:bg-slate-700"}`}
           ></div>
-          <span>{property?.hasElevator ? "Asansör Var" : "Asansör Yok"}</span>
+          <span className={`${property?.hasElevator ? "text-brand-gold" : "text-slate-300 dark:text-slate-700"}`}>{property?.hasElevator ? "Asansör Var" : "Asansör Yok"}</span>
         </div>
         <div className="flex items-center gap-2">
           <div
             className={`w-1.5 h-1.5 ${property?.hasParking ? "bg-brand-gold" : "bg-slate-300 dark:bg-slate-700"}`}
           ></div>
-          <span>{property?.hasParking ? "Otopark Var" : "Otopark Yok"}</span>
+          <span className={`${property?.hasParking ? "text-brand-gold" : "text-slate-300 dark:text-slate-700"}`}>{property?.hasParking ? "Otopark Var" : "Otopark Yok"}</span>
         </div>
         <div className="flex items-center gap-2">
           <div
-            className={`w-1.5 h-1.5 ${property?.isLoanEligible ? "bg-brand-gold" : "bg-slate-300 dark:bg-slate-700"}`}
+            className={`w-1.5 h-1.5 ${property?.isLoanEligible ? "bg-brand-gold " : "bg-slate-300 dark:bg-slate-700"}`}
           ></div>
-          <span>
+          <span className={`${property?.isLoanEligible ? "text-brand-gold" : "text-slate-300 dark:text-slate-700"}`}>
             {property?.isLoanEligible ? "Krediye Uygun" : "Krediye Uygun Değil"}
           </span>
         </div>

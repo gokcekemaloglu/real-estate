@@ -4,8 +4,8 @@ import { useNavigate } from 'react-router-dom'
 const KvkkText = () => {
   const navigate = useNavigate()  
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-brand-dark pt-32 pb-24 font-display text-slate-700 dark:text-slate-300 font-light text-xs leading-relaxed max-w-4xl mx-auto px-6 flex flex-col gap-6">
-      <h1 className="text-2xl font-serif text-slate-800 dark:text-white font-normal border-b pb-3">
+    <div className="min-h-screen bg-neutral-50 dark:bg-brand-dark pt-32 pb-24 font-display text-neutral-700 dark:text-neutral-300 font-light text-xs leading-relaxed max-w-4xl mx-auto px-6 flex flex-col gap-6">
+      <h1 className="text-2xl font-serif text-neutral-800 dark:text-white font-normal border-b pb-3">
         KVKK Aydınlatma ve Çerez Politikası Metni
       </h1>
       
@@ -39,7 +39,7 @@ const KvkkText = () => {
           KVKK’nın 11. maddesi uyarınca dilediğiniz an info@gorkememlak.com adresine yazarak kayıtlı verilerinizin ne olduğunu öğrenme, düzeltme talep etme veya sistemimizden (not geçmişleri ve üyelik dahil) tamamen silinmesini isteme hakkına sahipsiniz.
         </p>
       </section>
-      <div className="border-t border-slate-200 dark:border-slate-800 pt-6 mt-4 flex justify-center sm:justify-end">
+      <div className="border-t border-neutral-200 dark:border-neutral-800 pt-6 mt-4 flex justify-center sm:justify-end">
         <button
           type="button"
           title='Metni Okudum'

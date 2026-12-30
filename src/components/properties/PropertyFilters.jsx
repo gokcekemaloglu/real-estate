@@ -60,27 +60,27 @@ const PropertyFilters = () => {
 
   return (
     <div
-      className="w-full bg-white dark:bg-slate-900/40 backdrop-blur-xl border border-slate-200 dark:border-slate-800 p-6 shadow-xl mb-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-end transition-colors duration-300"
+      className="w-full bg-white dark:bg-neutral-800 backdrop-blur-xl border border-neutral-200 dark:border-neutral-800 p-6 shadow-xl mb-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-end transition-colors duration-300"
     >
       {/* 1. Keyword Text Search */}
       <div className="flex flex-col gap-1.5">
-        <label className="text-[10px] uppercase tracking-wider text-slate-400 font-medium">Arama / Anahtar Kelime</label>
+        <label className="text-[10px] uppercase tracking-wider text-neutral-400 font-medium">Arama / Anahtar Kelime</label>
         <input 
           type="text" 
           placeholder="Müstakil, Villa, Apartman..."
           value={titleQuery}
           onChange={(e) => setTitleQuery(e.target.value)}
-          className="input-premium bg-slate-100 dark:bg-slate-950/60 border-slate-300 dark:border-slate-800 text-slate-800 dark:text-white font-light placeholder:text-slate-400 focus:border-brand-gold"
+          className="input-premium bg-neutral-100 dark:bg-neutral-950/60 border-neutral-300 dark:border-neutral-800 text-neutral-800 dark:text-white font-light placeholder:text-neutral-400 focus:border-brand-gold"
         />
       </div>
 
       {/* 2. Listing Type Enums (sale/rent) */}
       <div className="flex flex-col gap-1.5">
-        <label className="text-[10px] uppercase tracking-wider text-slate-400 font-medium">Durum</label>
+        <label className="text-[10px] uppercase tracking-wider text-neutral-400 font-medium">Durum</label>
         <select 
           value={listingType}
           onChange={(e) => handleSelectChange("listingType", e.target.value)}
-          className="input-premium bg-slate-100 dark:bg-slate-950/60 border-slate-300 dark:border-slate-800 text-slate-600 dark:text-slate-400 font-light focus:border-brand-gold cursor-pointer"
+          className="input-premium bg-neutral-100 dark:bg-neutral-950/60 border-neutral-300 dark:border-neutral-800 text-neutral-600 dark:text-neutral-400 font-light focus:border-brand-gold cursor-pointer"
         >
           <option value="">Tümü</option>
           {listingTypeOptions?.map(option => <option key={option.value} value={option.value}>{option.label}</option> )}
@@ -89,11 +89,11 @@ const PropertyFilters = () => {
 
       {/* 3. Property Category Enums (apartment/house/villa/land/commercial) */}
       <div className="flex flex-col gap-1.5">
-        <label className="text-[10px] uppercase tracking-wider text-slate-400 font-medium">Kategori</label>
+        <label className="text-[10px] uppercase tracking-wider text-neutral-400 font-medium">Kategori</label>
         <select 
           value={propertyCategory}
           onChange={(e) => handleSelectChange("propertyCategory", e.target.value)}
-          className="input-premium bg-slate-100 dark:bg-slate-950/60 border-slate-300 dark:border-slate-800 text-slate-600 dark:text-slate-400 font-light focus:border-brand-gold cursor-pointer"
+          className="input-premium bg-neutral-100 dark:bg-neutral-950/60 border-neutral-300 dark:border-neutral-800 text-neutral-600 dark:text-neutral-400 font-light focus:border-brand-gold cursor-pointer"
         >
           <option value="">Tümü</option>
           {categoryOptions?.map(option => <option key={option.value} value={option.value}>{option.label}</option> )}
@@ -102,11 +102,11 @@ const PropertyFilters = () => {
 
       {/* 4. Localized Districts */}
       <div className="flex flex-col gap-1.5">
-        <label className="text-[10px] uppercase tracking-wider text-slate-400 font-medium">Şehir / Bölge</label>
+        <label className="text-[10px] uppercase tracking-wider text-neutral-400 font-medium">Şehir / Bölge</label>
         <select 
           value={district}
           onChange={(e) => handleSelectChange("district", e.target.value)}
-          className="input-premium bg-slate-100 dark:bg-slate-950/60 border-slate-300 dark:border-slate-800 text-slate-600 dark:text-slate-400 font-light focus:border-brand-gold cursor-pointer"
+          className="input-premium bg-neutral-100 dark:bg-neutral-950/60 border-neutral-300 dark:border-neutral-800 text-neutral-600 dark:text-neutral-400 font-light focus:border-brand-gold cursor-pointer"
         >
           <option value="">Tümü</option>
           {districtOptions?.map(option => <option key={option.value} value={option.value}>{option.label}</option> )}
@@ -115,11 +115,11 @@ const PropertyFilters = () => {
 
       {/* 5. Heating Type Enums (combi/air_conditioner/electric/central_share_meter/central/none) */}
       <div className="flex flex-col gap-1.5">
-        <label className="text-[10px] uppercase tracking-wider text-slate-400 font-medium">Isıtma Tipi</label>
+        <label className="text-[10px] uppercase tracking-wider text-neutral-400 font-medium">Isıtma Tipi</label>
         <select 
           value={heatingType}
           onChange={(e) => handleSelectChange("heatingType", e.target.value)}
-          className="input-premium bg-slate-100 dark:bg-slate-950/60 border-slate-300 dark:border-slate-800 text-slate-600 dark:text-slate-400 font-light focus:border-brand-gold cursor-pointer"
+          className="input-premium bg-neutral-100 dark:bg-neutral-950/60 border-neutral-300 dark:border-neutral-800 text-neutral-600 dark:text-neutral-400 font-light focus:border-brand-gold cursor-pointer"
         >
           <option value="">Tümü</option>
           {heatingOptions?.map(option => <option key={option.value} value={option.value}>{option.label}</option> )}

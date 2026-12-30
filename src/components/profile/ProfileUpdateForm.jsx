@@ -3,8 +3,8 @@ import FormInput from '../auth/FormInput'
 
 const ProfileUpdateForm = ({formik}) => {
   return (
-    <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-md transition-colors duration-300 w-full flex flex-col gap-5">
-      <h3 className="text-xs uppercase tracking-widest text-slate-400 font-medium mb-2 border-b border-slate-100 dark:border-slate-800/60 pb-3">
+    <div className="bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 p-6 sm:p-8 shadow-md transition-colors duration-300 w-full flex flex-col gap-5">
+      <h3 className="text-xs uppercase tracking-widest text-neutral-400 font-medium mb-2 border-b border-neutral-100 dark:border-neutral-800/60 pb-3">
         Kişisel Kimlik Bilgileri
       </h3>
 
@@ -67,7 +67,7 @@ const ProfileUpdateForm = ({formik}) => {
 
         {/* 6. Address Area Field */}
         <div className="flex flex-col gap-1.5 sm:col-span-2">
-          <label className="text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400 font-medium">Açık Adres Tanımı</label>
+          <label className="text-[11px] uppercase tracking-wider text-neutral-500 dark:text-neutral-400 font-medium">Açık Adres Tanımı</label>
           <textarea
             name="address"
             rows="3"
@@ -75,7 +75,7 @@ const ProfileUpdateForm = ({formik}) => {
             onChange={formik?.handleChange}
             onBlur={formik?.handleBlur}
             placeholder="Seyhan / Adana"
-            className="input-premium bg-slate-50 dark:bg-slate-950/60 border-slate-300 dark:border-slate-800 text-slate-800 dark:text-white font-light placeholder:text-slate-400 focus:border-brand-gold resize-none w-full"
+            className="input-premium bg-neutral-50 dark:bg-neutral-950/60 border-neutral-300 dark:border-neutral-800 text-neutral-800 dark:text-white font-light placeholder:text-neutral-400 focus:border-brand-gold resize-none w-full"
           />
           {formik?.touched?.address && formik?.errors?.address && (
             <div className="text-[11px] text-red-500 font-medium mt-0.5">{formik?.errors?.address}</div>

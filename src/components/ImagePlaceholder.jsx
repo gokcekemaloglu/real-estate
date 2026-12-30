@@ -6,7 +6,7 @@ const ImagePlaceholder = ({ type = "property", showText = false, isAdmin = false
   const isRent = type === "category_rent";
   const isTransfer = type === "category_transfer";
   return (
-    <div className="w-full h-full bg-slate-100 dark:bg-slate-950 flex flex-col items-center justify-center gap-3 transition-colors duration-300 relative select-none overflow-hidden">
+    <div className="w-full h-full bg-neutral-100 dark:bg-neutral-950 flex flex-col items-center justify-center gap-3 transition-colors duration-300 relative select-none overflow-hidden">
  
       {/* Blueprint grid dokusu (orijinal) */}
       <div className="absolute inset-0 opacity-[0.02] dark:opacity-5 bg-[linear-gradient(to_right,#b45309_1px,transparent_1px),linear-gradient(to_bottom,#b45309_1px,transparent_1px)] bg-size-[2rem_2rem]"></div>
@@ -30,7 +30,7 @@ const ImagePlaceholder = ({ type = "property", showText = false, isAdmin = false
       ))}
  
       {/* Dairesel çerçeve (badge) */}
-      <div className="relative z-10 w-[42%] aspect-square rounded-full border border-brand-gold/25 dark:border-amber-400/20 bg-white/40 dark:bg-slate-900/40 backdrop-blur-[1px] flex items-center justify-center shadow-sm">
+      <div className="relative z-10 w-[42%] aspect-square rounded-full dark:border-amber-400/20 bg-neutral-100/70 dark:bg-neutral-900/40 backdrop-blur-[1px] flex items-center justify-center shadow-sm">
         <svg
           className="w-[58%] h-[58%] text-brand-gold/70 dark:text-amber-400/70"
           viewBox="0 0 48 48"
@@ -91,7 +91,7 @@ const ImagePlaceholder = ({ type = "property", showText = false, isAdmin = false
       </div>
  
       {showText && (
-        <span className="relative z-10 text-[9px] uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500 font-medium">
+        <span className="relative z-10 text-[9px] uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500 font-medium">
           Henüz bir görsel eklenmedi
         </span>
       )}
