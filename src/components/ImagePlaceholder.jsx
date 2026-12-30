@@ -30,7 +30,7 @@ const ImagePlaceholder = ({ type = "property", showText = false, isAdmin = false
       ))}
  
       {/* Dairesel çerçeve (badge) */}
-      <div className="relative z-10 w-[42%] aspect-square rounded-full border border-brand-gold/25 dark:border-amber-400/20 bg-white/40 dark:bg-neutral-900/40 backdrop-blur-[1px] flex items-center justify-center shadow-sm">
+      <div className="relative z-10 w-[42%] aspect-square rounded-full dark:border-amber-400/20 bg-neutral-100/70 dark:bg-neutral-900/40 backdrop-blur-[1px] flex items-center justify-center shadow-sm">
         <svg
           className="w-[58%] h-[58%] text-brand-gold/70 dark:text-amber-400/70"
           viewBox="0 0 48 48"
