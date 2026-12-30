@@ -74,7 +74,7 @@ const HomeCategories = () => {
                 <span className="text-[12px] uppercase tracking-[0.2em] text-amber-400 font-semibold">
                   {category.subtitle}
                 </span>
-                <h3 className="text-xl font-serif font-normal text-white tracking-wide group-hover:tranneutral-x-1 transition-transform duration-300">
+                <h3 className="text-xl font-serif font-normal text-white tracking-wide group-hover:translate-x-1 transition-transform duration-300">
                   {category.title}
                 </h3>
               </div>

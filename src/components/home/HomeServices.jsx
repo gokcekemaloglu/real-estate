@@ -36,7 +36,7 @@ const HomeServices = () => {
   return (
     <section className="py-35 bg-white dark:bg-brand-dark transition-colors duration-300 relative overflow-hidden">
       {/* Subtle luxury brand identifier watermark background container */}
-      <div className="absolute top-1/2 left-1/2 -tranneutral-x-1/2 -tranneutral-y-1/2 text-[14vw] leading-[0.85] font-serif italic font-extrabold text-[#f4f4f4] dark:text-white/5 pointer-events-none select-none tracking-widest uppercase text-center">
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[14vw] leading-[0.85] font-serif italic font-extrabold text-[#f4f4f4] dark:text-white/5 pointer-events-none select-none tracking-widest uppercase text-center">
         Görkem <br /> Emlak
       </div>
 
