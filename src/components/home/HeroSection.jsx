@@ -19,7 +19,7 @@ const HeroSection = () => {
         className="absolute inset-0 w-full h-full object-cover"
       />
       {/* Overlay keeps the text readable on top of the image */}
-      <div className="absolute inset-0 bg-white/60 dark:bg-black/50"></div>
+      <div className="absolute inset-0"></div>
       {/* Background Geometric Line Effect - Fully uniform across layout boundaries */}
       <div className="absolute inset-0 opacity-[0.12] dark:opacity-15 bg-[linear-gradient(to_right,#b45309_1px,transparent_1px),linear-gradient(to_bottom,#b45309_1px,transparent_1px)] bg-size-[4rem_4rem]"></div>
       {/* Content Container */}
