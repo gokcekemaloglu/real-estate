@@ -73,7 +73,7 @@ const ContactInfo = () => {
           </span>
         </span>
 
-        <span className="ml-auto text-brand-gold text-xl group-hover:tranneutral-x-1 transition-transform">
+        <span className="ml-auto text-brand-gold text-xl group-hover:translate-x-1 transition-transform">
           →
         </span>
       </a>

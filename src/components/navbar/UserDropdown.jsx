@@ -21,7 +21,7 @@ const UserDropdown = ({ currentUser, isAdmin, logout, setIsDropdownOpen, current
           className="px-4 py-2.5 hover:bg-neutral-50 dark:hover:bg-neutral-950/40 hover:text-brand-gold flex items-center justify-between group transition-colors duration-200"
         >
           <span>Hesabım / Profil Güncelle</span>
-          <span className="opacity-0 group-hover:opacity-100 group-hover:tranneutral-x-0.5 transition-all duration-300 text-brand-gold font-sans font-medium text-sm">›</span>
+          <span className="opacity-0 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all duration-300 text-brand-gold font-sans font-medium text-sm">›</span>
         </Link>
 
         {/* Connected dynamic link structure ready for your upcoming backend bookmarks system */}
@@ -31,7 +31,7 @@ const UserDropdown = ({ currentUser, isAdmin, logout, setIsDropdownOpen, current
           className="px-4 py-2.5 hover:bg-neutral-50 dark:hover:bg-neutral-950/40 hover:text-brand-gold flex items-center justify-between group transition-colors duration-200"
         >
           <span>Favorilerim</span>
-          <span className="opacity-0 group-hover:opacity-100 group-hover:tranneutral-x-0.5 transition-all duration-300 text-brand-gold font-sans font-medium text-sm">›</span>
+          <span className="opacity-0 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all duration-300 text-brand-gold font-sans font-medium text-sm">›</span>
         </Link>
 
         {/* Conditional shortcut targeting admin panel if active session validates as administrator */}
@@ -42,7 +42,7 @@ const UserDropdown = ({ currentUser, isAdmin, logout, setIsDropdownOpen, current
             className="px-4 py-2.5 hover:bg-neutral-50 dark:hover:bg-neutral-950/40 text-amber-500 font-medium flex items-center justify-between group transition-colors duration-200"
           >
             <span>Admin Yönetim Paneli</span>
-            <span className="opacity-0 group-hover:opacity-100 group-hover:tranneutral-x-0.5 transition-all duration-300 text-amber-500 font-sans font-medium text-sm">›</span>
+            <span className="opacity-0 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all duration-300 text-amber-500 font-sans font-medium text-sm">›</span>
           </Link>
         )}
       </div>
