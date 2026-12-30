@@ -57,7 +57,7 @@ const ContactMap = () => {
           <polygon points="3 11 22 2 13 21 11 13 3 11" />
         </svg>
         Yol Tarifi Al
-        <span className="group-hover:tranneutral-x-1 transition-transform duration-300">
+        <span className="group-hover:translate-x-1 transition-transform duration-300">
           →
         </span>
       </a>

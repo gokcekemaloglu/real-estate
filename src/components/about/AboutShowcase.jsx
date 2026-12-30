@@ -5,7 +5,7 @@ const AboutShowcase = () => {
   return (
     <div className="relative group">
       {/* Elegant outer border framing effect */}
-      <div className="absolute -inset-4 border border-brand-gold/20 dark:border-brand-gold/10 tranneutral-x-2 tranneutral-y-2 group-hover:tranneutral-x-0 group-hover:tranneutral-y-0 transition-transform duration-500"></div>
+      <div className="absolute -inset-4 border border-brand-gold/20 dark:border-brand-gold/10 translate-x-2 translate-y-2 group-hover:translate-x-0 group-hover:translate-y-0 transition-transform duration-500"></div>
 
       {/* Main Premium Architecture Image Placeholder */}
       <div className="relative h-100 md:h-125 w-full bg-neutral-200 dark:bg-neutral-900 overflow-hidden shadow-2xl">
