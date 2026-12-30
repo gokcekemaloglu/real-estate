@@ -70,14 +70,13 @@ const HomeCategories = () => {
               <div className="absolute inset-0 bg-linear-to-t from-brand-dark via-brand-dark/30 to-transparent opacity-90 group-hover:opacity-80 transition-opacity duration-300"></div>
 
               {/* Central Absolute Title Card Metadata segment */}
-              <div className="absolute bottom-6 left-6 right-6 flex flex-col gap-1 z-20">
+              <div className="absolute bottom-4 left-6 right-6 flex flex-col gap-1 z-20">
                 <span className="text-[12px] uppercase tracking-[0.2em] text-amber-400 font-semibold">
                   {category.subtitle}
                 </span>
                 <h3 className="text-xl font-serif font-normal text-white tracking-wide group-hover:tranneutral-x-1 transition-transform duration-300">
                   {category.title}
                 </h3>
-                <div className="w-8 h-px bg-amber-400/60 mt-2 group-hover:w-16 transition-all duration-300"></div>
               </div>
             </div>
           ))}
