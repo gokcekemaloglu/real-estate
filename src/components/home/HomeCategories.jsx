@@ -31,8 +31,8 @@ const HomeCategories = () => {
     navigate(`/properties?${query}&page=1`);
   };
   return (
-    <section className="pt-24 pb-16 bg-slate-50 dark:bg-slate-950/20 border-y border-slate-100 dark:border-slate-900/60 transition-colors duration-300 relative overflow-hidden">
-      <div className="absolute inset-0 opacity-[0.12] dark:opacity-15 bg-[linear-gradient(to_right,#b45309_1px,transparent_1px),linear-gradient(to_bottom,#b45309_1px,transparent_1px)] bg-size-[4rem_4rem]"></div>
+    <section className="py-35 bg-[#f4f4f4] dark:bg-slate-950/20 border-y border-slate-100 dark:border-slate-900/60 transition-colors duration-300 relative overflow-hidden">
+      <div className="absolute inset-0 opacity-[0.03] dark:opacity-5 bg-[linear-gradient(to_right,#b45309_1px,transparent_1px),linear-gradient(to_bottom,#b45309_1px,transparent_1px)] bg-size-[4rem_4rem]"></div>
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">        
         {/* Section Title Ribbon */}
         <div className="text-center mb-12 md:mb-16">

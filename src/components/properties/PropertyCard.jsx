@@ -88,7 +88,7 @@ const PropertyCard = ({ property, propertyImages, viewMode, isFavorite = false, 
           <button 
             title="Detayları Gör"
             onClick={() => navigate(`/properties/${property?._id}`)}
-            className="text-[11px] uppercase tracking-wider text-slate-700 dark:text-slate-300 hover:text-brand-gold font-medium border-b border-slate-300 dark:border-slate-600 hover:border-brand-gold dark:hover:border-brand-gold pb-0.5 transition-colors duration-300 cursor-pointer hover:scale-105"
+            className="text-[11px] uppercase tracking-wider text-slate-700 dark:text-slate-300 hover:text-brand-gold font-medium border-b border-slate-700 dark:border-slate-300 hover:border-brand-gold dark:hover:border-white dark:hover:text-white pb-0.5 transition-colors duration-300 cursor-pointer hover:scale-105"
           >
             Detayları Gör
           </button>

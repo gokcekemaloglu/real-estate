@@ -34,7 +34,7 @@ const HomeFeatured = () => {
 
   if (!loading && featuredProperties?.length === 0) return null;
   return (
-    <section className="pt-24 pb-16 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800/60 transition-colors duration-300 relative overflow-hidden">
+    <section className="py-35 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800/60 transition-colors duration-300 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
         {/* Elegant Section Title Ribbon */}
         <div className="text-center mb-10 md:mb-14">

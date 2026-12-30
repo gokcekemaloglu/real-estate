@@ -33,7 +33,7 @@ const HomeRecent = () => {
 
   if (!loading && recentProperties?.length === 0) return null;
   return (
-    <section className="pt-24 pb-16 bg-slate-50 dark:bg-slate-950/20 border-t border-slate-100 dark:border-slate-900/60 transition-colors duration-300 relative overflow-hidden">
+    <section className="py-35 bg-[#f4f4f4] dark:bg-slate-950/20 border-t border-slate-100 dark:border-slate-900/60 transition-colors duration-300 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
         {/* Section Title Ribbon */}
         <div className="text-center mb-10 md:mb-14">

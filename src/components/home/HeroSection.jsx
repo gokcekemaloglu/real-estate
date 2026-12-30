@@ -4,9 +4,9 @@ import { useNavigate } from 'react-router-dom'
 const HeroSection = () => {
   const navigate = useNavigate()
   return (
-    <div className="relative min-h-135 mt-10 flex items-center justify-center bg-slate-50 dark:bg-brand-dark overflow-hidden font-display transition-colors duration-300 pt-28 sm:pt-24 md:pt-16">
+    <div className="relative min-h-135 mt-10 flex items-center justify-center bg-zinc-100 dark:bg-brand-dark overflow-hidden font-display transition-colors duration-300 pt-28 sm:pt-24 md:pt-9">
       {/* Background Geometric Line Effect - Fully uniform across layout boundaries */}
-      <div className="absolute inset-0 opacity-[0.12] dark:opacity-15 bg-[linear-gradient(to_right,#b45309_1px,transparent_1px),linear-gradient(to_bottom,#b45309_1px,transparent_1px)] bg-size-[4rem_4rem]"></div>      
+      <div className="absolute inset-0 opacity-[0.12] dark:opacity-15 bg-[linear-gradient(to_right,#b45309_1px,transparent_1px),linear-gradient(to_bottom,#b45309_1px,transparent_1px)] bg-size-[4rem_4rem]"></div>
       {/* Content Container */}
       <div className="relative z-10 max-w-6xl mx-auto px-6 text-center flex flex-col items-center">
         <span className="text-[10px] md:text-[12px] uppercase tracking-[0.25em] text-brand-gold font-bold mb-3 block animate-fade-in">
@@ -24,7 +24,7 @@ const HeroSection = () => {
             type="button"
             title='İlanları İncele'
             onClick={() => navigate("/properties")}
-            className="btn-premium px-8 py-3 text-xs font-semibold cursor-pointer shadow-md hover:bg-brand-gold hover:text-white transition-all duration-300 hover:scale-105 "
+            className="btn-premium px-8 py-3 text-xs font-semibold cursor-pointer shadow-md hover:bg-amber-400 hover:text-black transition-all duration-300 hover:scale-105 dark:border dark:border-amber-400"
           >
             İlanları İncele
           </button>
@@ -32,7 +32,7 @@ const HeroSection = () => {
             type="button"
             title='Bize Ulaşın'
             onClick={() => navigate("/contact")} 
-            className="px-8 py-3 text-xs uppercase tracking-widest text-brand-dark hover:text-brand-gold dark:text-slate-300 border border-brand-dark dark:border-slate-800 hover:border-brand-gold dark:hover:border-brand-gold transition-all duration-300 cursor-pointer bg-slate-50 hover:bg-white dark:bg-transparent hover:scale-105"
+            className="px-8 py-3 text-xs font-semibold uppercase tracking-widest text-brand-dark hover:text-white dark:text-slate-300 border border-brand-dark dark:border-slate-300 hover:border-brand-dark dark:hover:border-slate-300 dark:hover:bg-slate-300 dark:hover:text-brand-dark transition-all duration-300 cursor-pointer bg-slate-50 hover:bg-brand-dark dark:bg-brand-dark hover:scale-105"
           >
             Bize Ulaşın
           </button>

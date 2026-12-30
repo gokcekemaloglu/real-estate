@@ -73,7 +73,7 @@ const Navbar = () => {
             </div>
           ) : (
             <div className="hidden lg:flex">
-              <Link to="/login" className="btn-premium px-6 py-2.5 font-medium">
+              <Link to="/login" className="btn-premium px-6 py-2.5 font-semibold hover:bg-amber-400 hover:text-black transition-all duration-300">
                 Giriş Yap
               </Link>
             </div>
