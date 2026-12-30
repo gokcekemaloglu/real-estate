@@ -35,11 +35,11 @@ const PropertyDisplayBar = ({ viewMode, setViewMode, totalRecords = 0 }) => {
     setSearchParams(newParams, { replace: true });
   };
   return (
-    <div className="w-full bg-white dark:bg-slate-800 backdrop-blur-xl border border-slate-200 dark:border-slate-800 p-4 shadow-md mb-12 flex items-center justify-between gap-4 transition-colors duration-300 animate-fade-in">
+    <div className="w-full bg-white dark:bg-neutral-800 backdrop-blur-xl border border-neutral-200 dark:border-neutral-800 p-4 shadow-md mb-12 flex items-center justify-between gap-4 transition-colors duration-300 animate-fade-in">
       {/* Left Block: Real-time Data Record Counters info string */}
-      <div className="text-xs font-light text-slate-400 uppercase tracking-wider">
+      <div className="text-xs font-light text-neutral-400 uppercase tracking-wider">
         Toplam{" "}
-        <span className="font-medium text-slate-800 dark:text-white">
+        <span className="font-medium text-neutral-800 dark:text-white">
           {totalRecords}
         </span>{" "}
         İlan Portföyü
@@ -49,13 +49,13 @@ const PropertyDisplayBar = ({ viewMode, setViewMode, totalRecords = 0 }) => {
       <div className="flex items-center gap-4 sm:gap-6">
         {/* Dynamic Premium Sorting Dropdown Field Container */}
         <div className="flex items-center gap-2">
-          <label className="text-[10px] uppercase tracking-wider text-slate-400 font-medium hidden sm:inline">
+          <label className="text-[10px] uppercase tracking-wider text-neutral-400 font-medium hidden sm:inline">
             Sıralama:
           </label>
           <select
             value={currentSortKey}
             onChange={handleSortChange}
-            className="input-premium py-1.5 px-3 bg-slate-50 dark:bg-slate-950/40 border-slate-200 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-400 focus:border-brand-gold cursor-pointer"
+            className="input-premium py-1.5 px-3 bg-neutral-50 dark:bg-neutral-950/40 border-neutral-200 dark:border-neutral-800 text-xs text-neutral-600 dark:text-neutral-400 focus:border-brand-gold cursor-pointer"
           >
             <option value="createdAt:-1">En Yeni İlanlar</option>
             <option value="createdAt:1">En Eski İlanlar</option>
@@ -67,7 +67,7 @@ const PropertyDisplayBar = ({ viewMode, setViewMode, totalRecords = 0 }) => {
         </div>
 
         {/* Dynamic Layout Toggles (Grid / Row) bubble switch panel */}
-        <div className="flex items-center border border-slate-200 dark:border-slate-800 p-0.5 bg-slate-50 dark:bg-slate-950/40">
+        <div className="flex items-center border border-neutral-200 dark:border-neutral-800 p-0.5 bg-neutral-50 dark:bg-neutral-950/40">
           {/* Grid Layout Trigger Option Button */}
           <button
             type="button"
@@ -75,7 +75,7 @@ const PropertyDisplayBar = ({ viewMode, setViewMode, totalRecords = 0 }) => {
             className={`px-2.5 py-1 text-xs font-medium cursor-pointer transition-all duration-200 ${
               viewMode === "grid"
                 ? "bg-brand-gold text-white shadow-xs"
-                : "text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
+                : "text-neutral-400 hover:text-neutral-600 dark:hover:text-neutral-200"
             }`}
             title="Kart Görünümü"
           >
@@ -89,7 +89,7 @@ const PropertyDisplayBar = ({ viewMode, setViewMode, totalRecords = 0 }) => {
             className={`px-2.5 py-1 text-xs font-medium cursor-pointer transition-all duration-200 ${
               viewMode === "row"
                 ? "bg-brand-gold text-white shadow-xs"
-                : "text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
+                : "text-neutral-400 hover:text-neutral-600 dark:hover:text-neutral-200"
             }`}
             title="Satır Görünümü"
           >

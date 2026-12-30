@@ -6,7 +6,7 @@ const ContactHeader = () => {
       <span className="text-xs uppercase tracking-[0.3em] text-brand-gold font-bold mb-3 block">
         Bizimle İstediğiniz An İletişime Geçebilirsiniz
       </span>
-      <h1 className="text-4xl md:text-6xl font-light tracking-tight text-slate-900 dark:text-white leading-tight">
+      <h1 className="text-4xl md:text-6xl font-light tracking-tight text-neutral-900 dark:text-white leading-tight">
         Sorularınız İçin <br />
         <span className="font-serif italic text-brand-gold dark:text-amber-400">
           İletişim Hattımız

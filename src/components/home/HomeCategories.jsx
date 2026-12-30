@@ -31,7 +31,7 @@ const HomeCategories = () => {
     navigate(`/properties?${query}&page=1`);
   };
   return (
-    <section className="py-35 bg-[#f4f4f4] dark:bg-slate-950/20 border-y border-slate-100 dark:border-slate-900/60 transition-colors duration-300 relative overflow-hidden">
+    <section className="py-35 bg-[#f4f4f4] dark:bg-neutral-950/20 border-y border-neutral-100 dark:border-neutral-900/60 transition-colors duration-300 relative overflow-hidden">
       <div className="absolute inset-0 opacity-[0.03] dark:opacity-5 bg-[linear-gradient(to_right,#b45309_1px,transparent_1px),linear-gradient(to_bottom,#b45309_1px,transparent_1px)] bg-size-[4rem_4rem]"></div>
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">        
         {/* Section Title Ribbon */}
@@ -39,7 +39,7 @@ const HomeCategories = () => {
           <span className="text-[14px] uppercase tracking-[0.3em] text-brand-gold font-bold mb-2 block">
             Hızlı Kategoriler
           </span>
-          <h2 className="text-3xl md:text-4xl font-light tracking-tight text-slate-900 dark:text-white font-serif">
+          <h2 className="text-3xl md:text-4xl font-light tracking-tight text-neutral-900 dark:text-white font-serif">
             Aradığınız Portföyü <span className="text-brand-gold dark:text-amber-400">Hemen Bulun</span>
           </h2>
           <div className="w-12 h-px bg-brand-gold/40 mx-auto mt-4"></div>
@@ -55,7 +55,7 @@ const HomeCategories = () => {
             <div
               key={category.id}
               onClick={() => handleCategoryClick(category.queryParam)}
-              className="relative h-96 group overflow-hidden border border-slate-200 dark:border-slate-800/80 shadow-lg cursor-pointer bg-brand-dark animate-fade-in"
+              className="relative h-96 group overflow-hidden border border-neutral-200 dark:border-neutral-800/80 shadow-lg cursor-pointer bg-brand-dark animate-fade-in"
             >
               {isImageBroken ? (
                 <ImagePlaceholder type={placeholderType}/>
@@ -76,7 +76,7 @@ const HomeCategories = () => {
                 <span className="text-[12px] uppercase tracking-[0.2em] text-amber-400 font-semibold">
                   {category.subtitle}
                 </span>
-                <h3 className="text-xl font-serif font-normal text-white tracking-wide group-hover:translate-x-1 transition-transform duration-300">
+                <h3 className="text-xl font-serif font-normal text-white tracking-wide group-hover:tranneutral-x-1 transition-transform duration-300">
                   {category.title}
                 </h3>
                 <div className="w-8 h-px bg-amber-400/60 mt-2 group-hover:w-16 transition-all duration-300"></div>

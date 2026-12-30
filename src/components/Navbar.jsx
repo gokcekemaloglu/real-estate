@@ -28,12 +28,12 @@ const Navbar = () => {
   }, []);
 
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 bg-white/85 dark:bg-brand-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 font-display transition-colors duration-300">
+    <nav className="fixed top-0 left-0 w-full z-50 bg-white/85 dark:bg-brand-dark/80 backdrop-blur-md border-b border-neutral-200 dark:border-neutral-800 font-display transition-colors duration-300">
       <div className="w-full mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
         {/* Brand Luxury Logo */}
         <Link
           to="/"
-          className="text-lg md:text-xl lg:text-3xl uppercase tracking-[0.25em] text-slate-900 dark:text-white font-serif font-light transition-colors duration-300 shrink-0 select-none"
+          className="text-lg md:text-xl lg:text-3xl uppercase tracking-[0.25em] text-neutral-900 dark:text-white font-serif font-light transition-colors duration-300 shrink-0 select-none"
         >
           Görkem{" "}
           <span className="text-brand-gold font-sans font-semibold">Emlak</span>
@@ -53,7 +53,7 @@ const Navbar = () => {
               <button 
                 title="Profil/Hesap"
                 onClick={() => setIsDropdownOpen(!isDropdownOpen)}
-                className="text-xs font-light tracking-wide text-slate-500 dark:text-slate-400 hover:text-brand-gold cursor-pointer py-2 flex items-center gap-1 transition-colors duration-200 font-sans"
+                className="text-xs font-light tracking-wide text-neutral-500 dark:text-neutral-400 hover:text-brand-gold cursor-pointer py-2 flex items-center gap-1 transition-colors duration-200 font-sans"
               >
                 {/* Giriş:  */}
                 <span className="font-medium text-brand-gold border-b border-dashed border-brand-gold/40 hover:border-brand-gold pb-0.5">{currentUser}</span>
@@ -83,7 +83,7 @@ const Navbar = () => {
           <button
             title="Menü"
             onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden text-slate-800 dark:text-white focus:outline-none cursor-pointer p-2 ml-1 transition-colors duration-300"
+            className="lg:hidden text-neutral-800 dark:text-white focus:outline-none cursor-pointer p-2 ml-1 transition-colors duration-300"
           >
             <svg
               className="w-6 h-6"

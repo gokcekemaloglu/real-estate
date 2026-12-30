@@ -3,13 +3,13 @@ import { Link } from "react-router-dom";
 
 const KvkkCheckbox = ({ checked, onChange }) => {
   return (
-    <div className="flex items-start gap-2.5 my-5 select-none animate-fade-in text-[11px] font-light leading-relaxed text-slate-500 dark:text-slate-400">
+    <div className="flex items-start gap-2.5 my-5 select-none animate-fade-in text-[11px] font-light leading-relaxed text-neutral-500 dark:text-neutral-400">
       <input
         id="login-kvkk-consent"
         type="checkbox"
         checked={checked}
         onChange={(e) => onChange(e.target.checked)}
-        className="w-3.5 h-3.5 mt-0.5 accent-brand-gold border-slate-300 rounded-xs cursor-pointer shrink-0"
+        className="w-3.5 h-3.5 mt-0.5 accent-brand-gold border-neutral-300 rounded-xs cursor-pointer shrink-0"
       />
       <label htmlFor="login-kvkk-consent" className="cursor-pointer">
         Görkem Emlak{" "}

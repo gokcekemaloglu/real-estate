@@ -10,10 +10,10 @@ const ContactInfo = () => {
     <div className="lg:col-span-5 flex flex-col gap-10">
       {/* Office Address */}
       <div className="flex flex-col gap-2">
-        <h3 className="text-xl font-serif text-slate-800 dark:text-white tracking-wide">
+        <h3 className="text-xl font-serif text-neutral-800 dark:text-white tracking-wide">
           Ofis Adresi
         </h3>
-        <p className="text-sm text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+        <p className="text-sm text-neutral-500 dark:text-neutral-400 font-light leading-relaxed">
           YeşilYurt Mh. MaviBulvar Girişi <br />
           Sezer 4 Apartmanı Altı No: 13 <br />
           Seyhan, Adana / Türkiye
@@ -21,10 +21,10 @@ const ContactInfo = () => {
       </div>
       {/* Phone Numbers */}
       <div className="flex flex-col gap-2">
-        <h3 className="text-xl font-serif text-slate-800 dark:text-white tracking-wide">
+        <h3 className="text-xl font-serif text-neutral-800 dark:text-white tracking-wide">
           Telefon
         </h3>
-        <p className="text-sm text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+        <p className="text-sm text-neutral-500 dark:text-neutral-400 font-light leading-relaxed">
           Cep Telefonu:{" "}
           <a
             href="tel:+905067931320"
@@ -49,7 +49,7 @@ const ContactInfo = () => {
         title="WhatsApp"
         target="_blank"
         rel="noopener noreferrer"
-        className="group relative flex items-center gap-4 border border-brand-gold/30 bg-white dark:bg-slate-900 px-6 py-5 shadow-md hover:shadow-xl hover:border-brand-gold transition-all duration-300"
+        className="group relative flex items-center gap-4 border border-brand-gold/30 bg-white dark:bg-neutral-900 px-6 py-5 shadow-md hover:shadow-xl hover:border-brand-gold transition-all duration-300"
       >
         {/* WhatsApp Icon */}
         <span className="shrink-0 flex items-center justify-center w-12 h-12 rounded-full bg-[#25D366]">
@@ -65,15 +65,15 @@ const ContactInfo = () => {
         </span>
 
         <span className="flex flex-col">
-          <span className="text-sm uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
+          <span className="text-sm uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">
             Hemen Ulaşın
           </span>
-          <span className="text-lg font-serif text-slate-800 dark:text-white group-hover:text-brand-gold transition-colors">
+          <span className="text-lg font-serif text-neutral-800 dark:text-white group-hover:text-brand-gold transition-colors">
             WhatsApp'tan Yazın
           </span>
         </span>
 
-        <span className="ml-auto text-brand-gold text-xl group-hover:translate-x-1 transition-transform">
+        <span className="ml-auto text-brand-gold text-xl group-hover:tranneutral-x-1 transition-transform">
           →
         </span>
       </a>

@@ -42,14 +42,14 @@ const PropertyDetail = () => {
   // console.log("property-->", property);
   if (loading && !property?.title) {
     return (
-      <div className="min-h-screen bg-slate-50 dark:bg-brand-dark flex items-center justify-center">
-        <div className="w-12 h-12 border-2 border-slate-300 border-t-brand-gold rounded-full animate-spin"></div>
+      <div className="min-h-screen bg-neutral-50 dark:bg-brand-dark flex items-center justify-center">
+        <div className="w-12 h-12 border-2 border-neutral-300 border-t-brand-gold rounded-full animate-spin"></div>
       </div>
     )
   }
   
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-brand-dark pt-32 pb-24 font-display transition-colors duration-300 relative overflow-hidden">
+    <div className="min-h-screen bg-neutral-50 dark:bg-brand-dark pt-32 pb-24 font-display transition-colors duration-300 relative overflow-hidden">
       <div className="absolute inset-0 opacity-[0.02] dark:opacity-5 bg-[linear-gradient(to_right,#b45309_1px,transparent_1px),linear-gradient(to_bottom,#b45309_1px,transparent_1px)] bg-size-[4rem_4rem]"></div>
 
       <div className="max-w-6xl mx-auto px-6 relative">
@@ -57,7 +57,7 @@ const PropertyDetail = () => {
         <button 
           title='Tüm İlanları Gör'
           onClick={() => navigate("/properties")}
-          className="text-xs uppercase tracking-widest text-slate-400 hover:text-brand-gold mb-8 flex items-center gap-2 transition-colors cursor-pointer"
+          className="text-xs uppercase tracking-widest text-neutral-400 hover:text-brand-gold mb-8 flex items-center gap-2 transition-colors cursor-pointer"
         >
           ← Tüm İlanlara Dön
         </button>

@@ -36,7 +36,7 @@ const HomeServices = () => {
   return (
     <section className="py-35 bg-white dark:bg-brand-dark transition-colors duration-300 relative overflow-hidden">
       {/* Subtle luxury brand identifier watermark background container */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[14vw] leading-[0.85] font-serif italic font-extrabold text-[#f4f4f4] dark:text-white/5 pointer-events-none select-none tracking-widest uppercase text-center">
+      <div className="absolute top-1/2 left-1/2 -tranneutral-x-1/2 -tranneutral-y-1/2 text-[14vw] leading-[0.85] font-serif italic font-extrabold text-[#f4f4f4] dark:text-white/5 pointer-events-none select-none tracking-widest uppercase text-center">
         Görkem <br /> Emlak
       </div>
 
@@ -47,7 +47,7 @@ const HomeServices = () => {
           <span className="text-[14px] uppercase tracking-[0.3em] text-brand-gold font-bold mb-2 block">
             Çalışma İlkelerimiz
           </span>
-          <h2 className="text-3xl md:text-4xl font-light tracking-tight text-slate-900 dark:text-white font-serif">
+          <h2 className="text-3xl md:text-4xl font-light tracking-tight text-neutral-900 dark:text-white font-serif">
             Gayrimenkulde Güvenilir <span className="text-brand-gold dark:text-amber-400">Hizmet Standartları</span>
           </h2>
           <div className="w-12 h-px bg-brand-gold/40 mx-auto mt-4"></div>
@@ -58,19 +58,19 @@ const HomeServices = () => {
           {services.map((service) => (
             <div 
               key={service.id}
-              className="flex flex-col items-center text-center gap-4 group p-4 border border-transparent hover:border-slate-100 dark:hover:border-slate-900/40 hover:bg-slate-50/30 dark:hover:bg-slate-900/5 transition-all duration-300"
+              className="flex flex-col items-center text-center gap-4 group p-4 border border-transparent hover:border-neutral-100 dark:hover:border-neutral-900/40 hover:bg-neutral-50/30 dark:hover:bg-neutral-900/5 transition-all duration-300"
             >
               {/* Minimalist Icon Bubble Frame */}
-              <div className="group w-18 h-18 rounded-full border border-base dark:border-slate-400 flex items-center justify-center bg-white dark:bg-slate-900 dark:text-slate-400 group-hover:border-brand-gold group-hover:dark:bg-slate-900 shadow-xs">
+              <div className="group w-18 h-18 rounded-full border border-base dark:border-neutral-400 flex items-center justify-center bg-white dark:bg-neutral-900 dark:text-neutral-400 group-hover:border-brand-gold group-hover:dark:bg-neutral-900 shadow-xs">
                 {service.icon}
               </div>
 
               {/* Specification Meta Information */}
               <div className="flex flex-col gap-2 mt-2">
-                <h3 className="text-base font-serif font-normal text-slate-800 dark:text-white tracking-wide group-hover:text-brand-gold">
+                <h3 className="text-base font-serif font-normal text-neutral-800 dark:text-white tracking-wide group-hover:text-brand-gold">
                   {service.title}
                 </h3>
-                <p className="text-xs text-slate-500 dark:text-slate-400 font-light leading-relaxed max-w-sm group-hover:text-brand-gold">
+                <p className="text-xs text-neutral-500 dark:text-neutral-400 font-light leading-relaxed max-w-sm group-hover:text-brand-gold">
                   {service.description}
                 </p>
               </div>

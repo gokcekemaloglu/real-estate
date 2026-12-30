@@ -73,7 +73,7 @@ const Properties = () => {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-brand-dark pt-32 pb-24 font-display transition-colors duration-300 relative overflow-hidden">
+    <div className="min-h-screen bg-neutral-50 dark:bg-brand-dark pt-32 pb-24 font-display transition-colors duration-300 relative overflow-hidden">
       {/* Background Luxury Line Grid using Tailwind v4 syntax */}
       <div className="absolute inset-0 opacity-[0.02] dark:opacity-5 bg-[linear-gradient(to_right,#b45309_1px,transparent_1px),linear-gradient(to_bottom,#b45309_1px,transparent_1px)] bg-size-[4rem_4rem]"></div>
 
@@ -91,8 +91,8 @@ const Properties = () => {
           className={`transition-all duration-300 relative ${loading ? "opacity-40 pointer-events-none" : "opacity-100"}`}
         >
           {properties?.length === 0 ? (
-            <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-12 text-center text-slate-400 uppercase tracking-widest text-xs font-light shadow-sm">
-              <p className="text-sm font-light text-slate-400 dark:text-slate-500 uppercase tracking-widest mb-4">Kriterlere uygun veya sistemde kayıtlı herhangi bir mülk portföyü bulunamadı.</p>
+            <div className="bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 p-12 text-center text-neutral-400 uppercase tracking-widest text-xs font-light shadow-sm">
+              <p className="text-sm font-light text-neutral-400 dark:text-neutral-500 uppercase tracking-widest mb-4">Kriterlere uygun veya sistemde kayıtlı herhangi bir mülk portföyü bulunamadı.</p>
               <button 
                 title="Filtreleri Temizle"
                 onClick={handleClearFilters}
@@ -132,7 +132,7 @@ const Properties = () => {
           )}
         </div>
         {loading && (
-          <div className="fixed top-24 right-6 z-40 w-5 h-5 border-2 border-slate-300 border-t-brand-gold rounded-full animate-spin"></div>
+          <div className="fixed top-24 right-6 z-40 w-5 h-5 border-2 border-neutral-300 border-t-brand-gold rounded-full animate-spin"></div>
         )}
       </div>
     </div>

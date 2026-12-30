@@ -12,7 +12,7 @@ const Home = () => {
     "Görkem Emlak ile Adana'da satılık, kiralık ve devren gayrimenkul ilanlarını keşfedin. Daire, villa, arsa ve ticari mülk portföyümüze göz atın."
   )
   return (
-    <div className="bg-zinc-100 dark:bg-brand-dark transition-colors duration-300">
+    <div className="bg-neutral-100 dark:bg-brand-dark transition-colors duration-300">
       <HeroSection/>
       <HomeFeatured/>
       <HomeCategories/>
