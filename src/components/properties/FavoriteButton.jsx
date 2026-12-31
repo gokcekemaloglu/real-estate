@@ -1,6 +1,8 @@
-import React from 'react'
-import { useSelector } from 'react-redux';
-import useFavoritesCall from '../../hooks/useFavoritesCall';
+import React from "react";
+import { useSelector } from "react-redux";
+import useFavoritesCall from "../../hooks/useFavoritesCall";
+import { MEMBERSHIP_ENABLED } from "../../helper/featureFlags";
+
 
 const SIZE_CLASSES = {
   sm: { button: "w-7 h-7", icon: "w-3.5 h-3.5" },
@@ -11,14 +13,17 @@ const SIZE_CLASSES = {
 const FavoriteButton = ({ propertyId, size = "md", className = "" }) => {
   const { favoriteIds } = useSelector((state) => state.favorites);
   const { toggleFavorite } = useFavoritesCall();
- 
+
   const isFavorite = favoriteIds?.includes(propertyId);
-  const { button: buttonSize, icon: iconSize } = SIZE_CLASSES[size] || SIZE_CLASSES.md;
- 
+  const { button: buttonSize, icon: iconSize } =
+    SIZE_CLASSES[size] || SIZE_CLASSES.md;
+
   const handleClick = (e) => {
     e.stopPropagation(); // Kart/galeri üzerindeki navigate/lightbox tetikleyicilerini engelle
     if (propertyId) toggleFavorite(propertyId);
   };
+  // Favorites require an account
+  if (!MEMBERSHIP_ENABLED) return null;
   return (
     <button
       type="button"
@@ -33,10 +38,14 @@ const FavoriteButton = ({ propertyId, size = "md", className = "" }) => {
         strokeWidth="2"
         viewBox="0 0 24 24"
       >
-        <path strokeLinecap="round" strokeLinejoin="round" d="M4.318 6.318a4.5 4.318 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          d="M4.318 6.318a4.5 4.318 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+        />
       </svg>
     </button>
-  )
-}
+  );
+};
 
-export default FavoriteButton
+export default FavoriteButton;
