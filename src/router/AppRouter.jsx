@@ -6,6 +6,7 @@ import PrivateRouter from "./PrivateRouter";
 import AdminRoute from "./AdminRoute";
 import ScrollToTop from "../components/ScrollToTop";
 import KvkkText from "../pages/KvkkText";
+import { MEMBERSHIP_ENABLED } from "../helper/featureFlags";
 
 // Performance Optimization via Lazy Loading (Code Splitting)
 const Home = lazy(() => import("../pages/Home"));
@@ -57,7 +58,7 @@ const AppRouter = () => {
             </Route>
 
             <Route element={<AuthRoute />}>
-              <Route path="/register" element={<Register />} />
+              {MEMBERSHIP_ENABLED && <Route path="/register" element={<Register />} />}
               <Route path="/login" element={<Login />} />
             </Route>
 

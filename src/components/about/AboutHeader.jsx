@@ -8,7 +8,7 @@ const AboutHeader = () => {
       </span>
       <h1 className="text-4xl md:text-6xl font-light tracking-tight text-neutral-900 dark:text-white leading-tight">
         Görkem Emlak <br />
-        <span className="font-serif italic text-brand-gold dark:text-amber-400">
+        <span className="font-serif text-brand-gold dark:text-amber-400">
           Hikayesi ve İlkeleri
         </span>
       </h1>

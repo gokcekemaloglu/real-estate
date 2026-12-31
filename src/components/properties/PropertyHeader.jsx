@@ -8,7 +8,7 @@ const PropertyHeader = () => {
       </span>
       <h1 className="text-4xl md:text-5xl font-light tracking-tight text-neutral-900 dark:text-white leading-tight">
         Güncel Emlak <br />
-        <span className="font-serif italic text-brand-gold dark:text-amber-400">
+        <span className="font-serif text-brand-gold dark:text-amber-400">
           İlanları
         </span>
       </h1>

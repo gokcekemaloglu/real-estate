@@ -1,6 +1,7 @@
 import React from "react";
 import { Link, NavLink } from "react-router-dom";
 import { getNavigationRoutes } from "../../helper/navigationRoutes";
+import { MEMBERSHIP_ENABLED } from "../../helper/featureFlags";
 
 const MobileMenu = ({ setIsOpen, logout, currentUser, token, isAdmin, currentUserId }) => {
   const activeRoutes = getNavigationRoutes(isAdmin, token, currentUserId);
@@ -37,7 +38,7 @@ const MobileMenu = ({ setIsOpen, logout, currentUser, token, isAdmin, currentUse
         >
           Çıkış Yap ({currentUser})
         </button>
-      ) : (
+      ) : MEMBERSHIP_ENABLED ? (
         <Link
           to="/login"
           onClick={() => setIsOpen(false)}
@@ -45,7 +46,7 @@ const MobileMenu = ({ setIsOpen, logout, currentUser, token, isAdmin, currentUse
         >
           Giriş Yap
         </Link>
-      )}
+      ) : null}
     </div>
   );
 };

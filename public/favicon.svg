@@ -1,12 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="10" fill="#0f172a" />
-  <text
-    x="32"
-    y="45"
-    text-anchor="middle"
-    font-family="Georgia, 'Times New Roman', serif"
-    font-size="34"
-    font-weight="400"
-    fill="#b45309"
-  >G</text>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2026 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="512px" height="512px" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 443.16 443.16"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil1 {fill:#B45309}
+    .fil0 {fill:white}
+   ]]>
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="favicon">
+   <path class="fil0" d="M41.14 443.16l360.88 0c22.62,0 41.14,-19.48 41.14,-43.28l0 -356.6c0,-23.81 -18.52,-43.28 -41.14,-43.28l-360.88 0c-22.63,0 -41.14,19.47 -41.14,43.28l0 356.6c0,23.8 18.51,43.28 41.14,43.28z"/>
+   <path class="fil1" d="M199.2 27.58c58.13,0 110.28,25.58 145.84,66.08l-82.51 71.9c-15.49,-17.51 -38.12,-28.54 -63.33,-28.54 -46.71,0 -84.57,37.86 -84.57,84.56 0,46.7 37.86,84.56 84.57,84.56 28.83,0 54.29,-14.43 69.56,-36.47l-91.12 0 0 -89.54 95.27 0 87.12 0 28.71 0 49.22 0 0 39.65 -44.77 0c0,0.6 0.01,1.2 0.01,1.8 0,12.33 -1.17,24.39 -3.37,36.08l48.13 0 0 28.57 -55.81 0c-4.94,13.97 -11.43,27.2 -19.27,39.5l75.08 0 0 39.66 -108.56 0c-34.42,31.19 -80.09,50.19 -130.2,50.19 -107.15,0 -194.01,-86.86 -194.01,-194 0,-107.14 86.86,-194 194.01,-194z"/>
+  </g>
+ </g>
 </svg>
