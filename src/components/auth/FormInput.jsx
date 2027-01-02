@@ -20,6 +20,7 @@ const FormInput = ({
     <div className="flex flex-col gap-1.5">
       <label className="text-xs uppercase tracking-wider text-neutral-500 dark:text-neutral-400 font-medium">
         {label}
+        {required && <span className="text-red-500"> *</span>}
       </label>
       <div className="relative w-full">
         <input

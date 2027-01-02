@@ -36,12 +36,14 @@ const FormBlockPrice = ({formik, listingTypeOptions, categoryOptions, rentPeriod
         name="listingType"
         options={listingTypeOptions}
         formik={formik}
+        required
       />
       <FormSelectField
         label="Mülk Kategorisi"
         name="propertyCategory"
         options={categoryOptions}
         formik={formik}
+        required
       />
       {showRentPeriod && (
         <FormSelectField
@@ -49,6 +51,7 @@ const FormBlockPrice = ({formik, listingTypeOptions, categoryOptions, rentPeriod
           name="rentPeriod"
           options={rentPeriodOptions}
           formik={formik}
+          required
         />
       )}
     </div>

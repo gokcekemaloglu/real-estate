@@ -106,6 +106,20 @@ const AdminPropertyForm = () => {
     label: `${customer.firstName} ${customer.lastName} (${customer.phone})`
   })) || []
 
+  // Submit, then bring the first invalid field into view
+const handleSubmit = async (e) => {
+  e.preventDefault()
+  const form = e.currentTarget // keep a reference before awaiting
+
+  const errors = await formik.validateForm()
+  formik.submitForm() // shows the messages and saves if everything is valid
+
+  // form.elements follows the on-screen order, so this is the topmost error
+  const firstInvalid = [...form.elements].find((field) => errors[field.name])
+  firstInvalid?.scrollIntoView({ behavior: "smooth", block: "center" })
+  firstInvalid?.focus({ preventScroll: true })
+}
+
   if (loading && isEditMode) {
     return (
       <div className="flex items-center justify-center min-h-100">
@@ -133,7 +147,7 @@ const AdminPropertyForm = () => {
       </div>
 
       {/* Main Unified Submission Form Framework */}
-      <form onSubmit={formik.handleSubmit} className="flex flex-col gap-6">
+      <form onSubmit={handleSubmit} className="flex flex-col gap-6">
         <FormBlockImage propertyId={id} isEditMode={isEditMode}/>
         <FormBlockTitle formik={formik}/>
         <FormBlockPrice formik={formik} listingTypeOptions={listingTypeOptions} categoryOptions={categoryOptions} rentPeriodOptions={rentPeriodOptions} />
