@@ -32,8 +32,8 @@ const Footer = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-8 border-b border-neutral-300 dark:border-neutral-800">
           {/* Column 1: Brand Statement */}
           <div className="flex flex-col gap-3">
-            <Logo className="h-8 flex self-start" />
-            <p className="text-xs text-neutral-600 dark:text-neutral-400 font-light leading-relaxed max-w-sm">
+            <Logo className="h-8 self-start" />
+            <p className="text-sm md:text-xs text-neutral-600 dark:text-neutral-400 font-light leading-relaxed max-w-sm">
               2002'den beri Adana'da, her bütçeye uygun ev, arsa ve iş yeri için
               güvenilir danışmanınız.
             </p>
@@ -110,7 +110,7 @@ const Footer = () => {
                 key={to}
                 to={to}
                 title={label}
-                className="hover:text-brand-gold transition-colors duration-200"
+                className="hover:text-brand-gold py-1 transition-colors duration-200"
               >
                 {label}
               </Link>
