@@ -20,7 +20,7 @@ const FormBlockTitle = ({ formik }) => {
 
       <div className="flex flex-col gap-1.5">
         <label className="text-[10px] uppercase tracking-wider text-slate-400 font-medium">
-          Mimari Açıklama
+          Mimari Açıklama <span className="text-red-500"> *</span>
         </label>
         <textarea
           name="description"

@@ -1,10 +1,13 @@
 import React from 'react'
 
-const FormSelectField = ({label, name, options, formik}) => {
+const FormSelectField = ({label, name, options, formik, required = false}) => {
     const hasError = formik.touched[name] && formik.errors[name]
   return (
     <div className="flex flex-col gap-1.5">
-      <label className="text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400 font-medium">{label}</label>
+      <label className="text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400 font-medium">
+        {label}
+        {required && <span className="text-red-500"> *</span>}
+      </label>
       <select
         name={name}
         value={formik.values[name]}
