@@ -8,6 +8,7 @@ import { SignInSchema } from "../helper/ValidationSchemas";
 import GoogleLoginButton from "../components/auth/GoogleLoginButton";
 import { useState } from "react";
 import KvkkCheckbox from "../components/auth/KvkkCheckbox";
+import { MEMBERSHIP_ENABLED } from "../helper/featureFlags";
 
 const Login = () => {
   const { login } = useAuthCall();
