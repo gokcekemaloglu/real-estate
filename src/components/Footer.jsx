@@ -75,7 +75,7 @@ const Footer = () => {
           </FooterColumn>
           {/* Column 4: WhatssApp */}
           <FooterColumn title="WhatsApp">
-            <p className="text-xs text-neutral-600 dark:text-neutral-400 font-light leading-relaxed max-w-sm">
+            <p className="text-sm md:text-xs text-neutral-600 dark:text-neutral-400 font-light leading-relaxed max-w-sm">
               WhatsApp üzerinden ilanlar hakkında bilgi almak için bize
               ulaşabilirsiniz.
             </p>
