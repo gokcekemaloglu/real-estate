@@ -34,9 +34,8 @@ const Footer = ({ isCompact = false }) => {
             {/* Column 1: Brand Statement */}
             <div className="flex flex-col gap-3">
               <Logo className="h-8 self-start" />
-              <p className="text-sm md:text-xs text-neutral-600 dark:text-neutral-400 font-light leading-relaxed max-w-sm">
-                2002'den beri Adana'da, her bütçeye uygun ev, arsa ve iş yeri
-                için güvenilir danışmanınız.
+              <p className="text-sm md:text-xs text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-sm">
+                2002'den beri Adana'da, her bütçeye uygun ev, arsa ve iş yeri için güvenilir danışmanınız.
               </p>
             </div>
             {/* Column 2: Address */}
@@ -65,7 +64,7 @@ const Footer = ({ isCompact = false }) => {
                   key={phone.href}
                   href={phone.href}
                   title={`Ara ${phone.display}`}
-                  className="flex gap-1.5 w-fit py-1 hover:text-brand-gold transition-colors"
+                  className="flex gap-1.5 hover:text-brand-gold transition-colors"
                 >
                   <span>{phone.label}:</span>
                   <span className="font-medium text-brand-gold dark:text-amber-400">
