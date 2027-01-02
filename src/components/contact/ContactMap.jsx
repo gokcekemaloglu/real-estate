@@ -1,4 +1,3 @@
-import React from 'react'
 import {DIRECTIONS_URL, MAP_EMBED_URL} from "../../helper/companyInfo"
 
 const ContactMap = () => {
