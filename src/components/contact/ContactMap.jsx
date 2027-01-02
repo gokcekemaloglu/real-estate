@@ -15,7 +15,7 @@ const ContactMap = () => {
       </div>
  
       {/* Map */}
-      <div className="relative w-full h-80 lg:h-105 border border-neutral-200 dark:border-neutral-800 shadow-md overflow-hidden">
+      <div className="relative w-full h-90 lg:h-70 border border-neutral-200 dark:border-neutral-800 shadow-md overflow-hidden">
         <iframe
           title="Görkem Emlak Ofis Konumu"
           src={MAP_EMBED_URL}
