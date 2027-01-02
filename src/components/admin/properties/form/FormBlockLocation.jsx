@@ -22,6 +22,7 @@ const FormBlockLocation = ({formik, districtOptions}) => {
         name="district"
         options={districtOptions}
         formik={formik}
+        required
       />
       <FormInput
         label="Mahalle"
