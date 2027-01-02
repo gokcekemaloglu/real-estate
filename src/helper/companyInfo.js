@@ -3,7 +3,7 @@ export const OFFICE_ADDRESS = [
   "YeşilYurt Mh. MaviBulvar Girişi",
   "Sezer 4 Apartmanı Altı No:13",
   "Seyhan, Adana",
-];;
+];
 
 export const OFFICE_LAT = 37.029162790801244;
 export const OFFICE_LNG = 35.30987418536411;

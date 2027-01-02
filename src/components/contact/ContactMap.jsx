@@ -1,8 +1,7 @@
 import React from 'react'
-import {DIRECTIONS_URL, MAP_EMBED_URL, OFFICE_ADDRESS} from "../../helper/companyInfo"
+import {DIRECTIONS_URL, MAP_EMBED_URL} from "../../helper/companyInfo"
 
 const ContactMap = () => {
-  const encodedAddress = encodeURIComponent(OFFICE_ADDRESS);
  
   return (
     <div className="lg:col-span-7 flex flex-col gap-4">
