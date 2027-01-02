@@ -1,15 +1,9 @@
 import React from 'react'
+import {DIRECTIONS_URL, MAP_EMBED_URL, OFFICE_ADDRESS} from "../../helper/companyInfo"
 
 const ContactMap = () => {
-  const officeAddress = "YeşilYurt Mh. MaviBulvar Girişi Sezer 4 Apartmanı Altı No:13, Seyhan, Adana";
-  const officeLat = 37.029162790801244;
-  const officeLng = 35.30987418536411;
-  const officeLabel = encodeURIComponent("Görkem Emlak");
-  const encodedAddress = encodeURIComponent(officeAddress);
+  const encodedAddress = encodeURIComponent(OFFICE_ADDRESS);
  
-  const mapEmbedUrl = `https://www.google.com/maps?q=${officeLat},${officeLng}(${officeLabel})&z=17&output=embed`;
- 
-  const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${officeLat},${officeLng}`;
   return (
     <div className="lg:col-span-7 flex flex-col gap-4">
       <div className="flex flex-col gap-2">
@@ -25,7 +19,7 @@ const ContactMap = () => {
       <div className="relative w-full h-80 lg:h-105 border border-neutral-200 dark:border-neutral-800 shadow-md overflow-hidden">
         <iframe
           title="Görkem Emlak Ofis Konumu"
-          src={mapEmbedUrl}
+          src={MAP_EMBED_URL}
           width="100%"
           height="100%"
           style={{ border: 0 }}
@@ -38,7 +32,7 @@ const ContactMap = () => {
  
       {/* Direction Button */}
       <a
-        href={directionsUrl}
+        href={DIRECTIONS_URL}
         title='Yol Tarifi Al'
         target="_blank"
         rel="noopener noreferrer"

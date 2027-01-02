@@ -13,6 +13,7 @@ import { useTheme } from "../context/ThemeContext";
 // Theme-specific logos
 import logoLight from "../assets/logo/logo-light.svg";
 import logoDark from "../assets/logo/logo-dark.svg";
+import Logo from "./Logo";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -39,11 +40,7 @@ const Navbar = () => {
       <div className="w-full mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
         {/* Brand Luxury Logo */}
         <Link to="/" className="shrink-0 select-none">
-          <img
-            src={isDarkMode ? logoDark : logoLight}
-            alt="Görkem Emlak"
-            className="h-8 md:h-10 lg:h-12 w-auto"
-          />
+          <Logo className="h-8 md:h-10 lg:h-12" />
         </Link>
         {/* <Link
           to="/"

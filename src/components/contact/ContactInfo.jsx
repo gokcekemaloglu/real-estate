@@ -1,11 +1,7 @@
 import React from "react";
+import {WHATSAPP_URL, OFFICE_ADDRESS, PHONES} from "../../helper/companyInfo"
 
 const ContactInfo = () => {
-  const whatsappNumber = "905067931320";
-  const presetMessage = encodeURIComponent(
-    "Merhaba Cemal Bey, Görkem Emlak web siteniz üzerinden ilanlarınız hakkında bilgi almak için ulaşıyorum.",
-  );
-  const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${presetMessage}`;
   return (
     <div className="lg:col-span-5 flex flex-col gap-10">
       {/* Office Address */}
@@ -14,9 +10,9 @@ const ContactInfo = () => {
           Ofis Adresi
         </h3>
         <p className="text-sm text-neutral-500 dark:text-neutral-400 font-light leading-relaxed">
-          YeşilYurt Mh. MaviBulvar Girişi <br />
-          Sezer 4 Apartmanı Altı No: 13 <br />
-          Seyhan, Adana / Türkiye
+          {OFFICE_ADDRESS.map((line) => (
+            <span key={line} className="block">{line}</span>
+          ))}
         </p>
       </div>
       {/* Phone Numbers */}
@@ -25,27 +21,18 @@ const ContactInfo = () => {
           Telefon
         </h3>
         <p className="text-sm text-neutral-500 dark:text-neutral-400 font-light leading-relaxed">
-          Cep Telefonu:{" "}
-          <a
-            href="tel:+905067931320"
-            className="font-normal text-brand-gold"
-          >
-            +90 (506) 793 1320
-          </a>{" "}
-          <br />
-          Ofis Telefonu:{" "}
-          <a
-            href="tel:+903222264704"
-            className="font-normal text-brand-gold"
-          >
-            +90 (322) 226 4704
-          </a>
+          {PHONES.map(({ label, display, href }) => (
+            <span key={href} className="block">
+              {label} Telefonu:{" "}
+              <a href={href} className="font-normal text-brand-gold">{display}</a>
+            </span>
+          ))}
         </p>
       </div>
 
       {/* WhatsApp CTA */}
       <a
-        href={whatsappUrl}
+        href={WHATSAPP_URL}
         title="WhatsApp"
         target="_blank"
         rel="noopener noreferrer"
