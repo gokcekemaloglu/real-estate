@@ -1,4 +1,4 @@
-import { useDispatch } from "react-redux";
+import { useDispatch, useSelector } from "react-redux";
 import useAxios, { axiosPublic } from "./useAxios";
 import { fetchFail, fetchStart, setData } from "../features/propertySlice";
 import { SweetAlertIcons, SweetConfirm, SweetNotify } from "../helper/SweetNotify";
@@ -6,6 +6,8 @@ import { SweetAlertIcons, SweetConfirm, SweetNotify } from "../helper/SweetNotif
 const usePropertyCall = () => {
   const dispatch = useDispatch();
   const axiosWithToken = useAxios();
+
+  const {token, isAdmin} = useSelector(state => state.auth)
 
   const handleError = (error, fallbackMsg) => {
     const errorMsg = error?.response?.data?.message || fallbackMsg
@@ -16,7 +18,9 @@ const usePropertyCall = () => {
   const getSinglePropertyData = async (id) => {
     dispatch(fetchStart());
     try {
-      const {data} = await axiosPublic(`properties/${id}`)
+      // Admins must send their token to receive the owner's details
+      const client = token && isAdmin ? axiosWithToken : axiosPublic;
+      const {data} = await client(`properties/${id}`)
       dispatch(setData({endpoint:"property", data: data?.data}))
     } catch (error) {
       handleError(error, "Gayrimenkul detayları yüklenirken beklenmedik bir hata oluştu!");
